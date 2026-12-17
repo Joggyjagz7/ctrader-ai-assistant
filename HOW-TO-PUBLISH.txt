@@ -1,0 +1,54 @@
+HOW TO PUBLISH THIS GUIDE ON GITBOOK
+====================================
+
+This folder is a ready GitBook repository. GitBook reads SUMMARY.md for the
+sidebar, README.md for the home page, and the images in the assets folder.
+
+What is in the folder
+---------------------
+.gitbook.yaml          GitBook settings (may be hidden on your computer; that's fine)
+README.md              Home page: Overview
+SUMMARY.md             Sidebar order and page groups
+getting-started/       Install AI Assistant, Ask your first question
+using-ai-assistant/    What you can ask, Prompt examples, Everyday workflows
+reference/             Settings, Limitations, Safety, Troubleshooting, FAQ, About
+assets/                All 16 screenshots used in the pages
+HOW-TO-PUBLISH.txt     This file (GitBook ignores it)
+
+1. Put the files on GitHub
+--------------------------
+a. Sign in to github.com and create a new repository, for example
+   "ctrader-ai-assistant-guide". Leave "Add a README" unticked.
+b. On the empty repository page, click "uploading an existing file".
+c. Unzip the download. Open the unzipped folder, select EVERYTHING inside it
+   (the three folders, the assets folder and the files), and drag it all onto
+   the GitHub upload page. Drag the contents, not the outer folder.
+d. Wait until every file is listed, including the 16 images in assets, then
+   click "Commit changes".
+e. Check: on GitHub, open the assets folder. You should see 16 .png files.
+
+2. Connect GitBook to the repository
+------------------------------------
+a. Sign in to gitbook.com (the free plan is enough) and create a new space.
+b. Open the space, click "Set up Git Sync" (top right), choose GitHub and
+   authorise GitBook.
+c. Pick your repository and the "main" branch.
+d. When GitBook asks which way to sync first, choose GitHub -> GitBook, so
+   your files fill the space.
+e. Wait for the sync to finish. The sidebar should show Overview, then the
+   groups Get started, Use AI Assistant and Reference.
+
+3. Publish
+----------
+a. Click "Publish" / "Share" and publish the space as a public site.
+b. Open the public link in a private browser window to check that anyone can
+   see it, then add the link to your submission email.
+
+If something looks wrong
+------------------------
+- Images missing: the assets folder didn't upload. Upload the 16 files into a
+  folder named exactly "assets" in the repository root.
+- Pages in the wrong order: SUMMARY.md didn't upload or is in a subfolder. It
+  must sit in the repository root next to README.md.
+- Boxes such as {% hint %} show as plain text: the space was filled by
+  "Import" instead of Git Sync. Delete the space and use Git Sync (step 2).
