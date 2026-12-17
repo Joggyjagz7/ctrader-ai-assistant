@@ -13,7 +13,7 @@ SUMMARY.md             Sidebar order and page groups
 getting-started/       Install AI Assistant, Ask your first question
 using-ai-assistant/    What you can ask, Prompt examples, Everyday workflows
 reference/             Settings, Limitations, Safety, Troubleshooting, FAQ, About
-assets/                All 16 screenshots used in the pages
+assets/                All 20 images: screenshots, Store listing and plugin icon
 brand/                 Site logo (light and dark) and favicon, uploaded in step 4
 HOW-TO-PUBLISH.txt     This file (GitBook ignores it)
 
@@ -25,9 +25,10 @@ b. On the empty repository page, click "uploading an existing file".
 c. Unzip the download. Open the unzipped folder, select EVERYTHING inside it
    (all the folders, including assets and brand, and the files), and drag it all onto
    the GitHub upload page. Drag the contents, not the outer folder.
-d. Wait until every file is listed, including the 16 images in assets, then
+d. Wait until every file is listed, including the 20 images in assets, then
    click "Commit changes".
-e. Check: on GitHub, open the assets folder. You should see 16 .png files.
+e. Check: on GitHub, open the assets folder. You should see 20 image files
+   (19 .png and 1 .jpg).
 
 2. Connect GitBook to the repository
 ------------------------------------
@@ -66,7 +67,7 @@ computer with the Helvetica Neue font.
 
 If something looks wrong
 ------------------------
-- Images missing: the assets folder didn't upload. Upload the 16 files into a
+- Images missing: the assets folder didn't upload. Upload the 20 files into a
   folder named exactly "assets" in the repository root.
 - Pages in the wrong order: SUMMARY.md didn't upload or is in a subfolder. It
   must sit in the repository root next to README.md.

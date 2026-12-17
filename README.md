@@ -5,6 +5,8 @@ icon: house
 
 # AI Assistant for cTrader Mobile
 
+<figure><img src="assets/plugin-icon.png" alt="The AI Assistant plugin icon: the letters AI and the word Assistant on a blue background with a rising chart line" width="64"></figure>
+
 AI Assistant is a free chat plugin for cTrader Mobile. Ask a question the way you would ask a colleague, and it answers with figures from your account and the market: balance and margin, open positions and pending orders, trading results, symbol details, prices, news and economic events.
 
 It saves you moving between screens to piece the answer together, and it can combine account and market data in one answer, such as your euro exposure ahead of a central bank decision.
@@ -18,6 +20,10 @@ It saves you moving between screens to piece the answer together, and it can com
 | **Works in** | cTrader Mobile, Web, Windows and Mac. This guide covers cTrader Mobile only. |
 | **Version** | 1.0, July 2026 |
 | **Access** | Read-only. It reads your account and market data but can't place, change or close trades. |
+
+The plugin's listing in cTrader Store shows the same details. Look for this icon when you search the Store.
+
+<figure><img src="assets/store-listing-web.png" alt="The AI Assistant listing in cTrader Store, showing the plugin icon, Multi-platform plugin, Version 1.0 from July 2026, Windows, Mac, Mobile and Web, and a 5.0 rating" width="600"></figure>
 
 {% hint style="warning" %}
 AI Assistant is not made by Spotware, the company behind cTrader, and its answers can be wrong. Read [**Safety and precautions**](reference/safety-and-precautions.md) before you use it with a live account.
