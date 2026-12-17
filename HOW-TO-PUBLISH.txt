@@ -7,12 +7,14 @@ sidebar, README.md for the home page, and the images in the assets folder.
 What is in the folder
 ---------------------
 .gitbook.yaml          GitBook settings (may be hidden on your computer; that's fine)
+gitbook-docs.yaml      Site settings for GitBook site Git Sync
 README.md              Home page: Overview
 SUMMARY.md             Sidebar order and page groups
 getting-started/       Install AI Assistant, Ask your first question
 using-ai-assistant/    What you can ask, Prompt examples, Everyday workflows
 reference/             Settings, Limitations, Safety, Troubleshooting, FAQ, About
 assets/                All 16 screenshots used in the pages
+brand/                 Site logo (light and dark) and favicon, uploaded in step 4
 HOW-TO-PUBLISH.txt     This file (GitBook ignores it)
 
 1. Put the files on GitHub
@@ -21,7 +23,7 @@ a. Sign in to github.com and create a new repository, for example
    "ctrader-ai-assistant-guide". Leave "Add a README" unticked.
 b. On the empty repository page, click "uploading an existing file".
 c. Unzip the download. Open the unzipped folder, select EVERYTHING inside it
-   (the three folders, the assets folder and the files), and drag it all onto
+   (all the folders, including assets and brand, and the files), and drag it all onto
    the GitHub upload page. Drag the contents, not the outer folder.
 d. Wait until every file is listed, including the 16 images in assets, then
    click "Commit changes".
@@ -44,6 +46,24 @@ a. Click "Publish" / "Share" and publish the space as a public site.
 b. Open the public link in a private browser window to check that anyone can
    see it, then add the link to your submission email.
 
+4. Add the logo and favicon
+---------------------------
+Git Sync doesn't set the logo or favicon, so upload them by hand. The files
+are in the brand folder (on GitHub or in your copy of this folder).
+
+a. In GitBook, open your site, then go to Settings > Customization.
+b. Under Logo, upload brand/logo-light.png for light mode and
+   brand/logo-dark.png for dark mode.
+c. Under Favicon, upload brand/favicon-512.png. If GitBook asks for a small
+   size too, use brand/favicon-32.png.
+d. Set the primary colour to #0E7490 so links and highlights match the logo.
+e. The logo already says "AI Assistant Guide". If GitBook also shows the site
+   title as text in the header, turn the text title off.
+f. Save, then reload the public link to check the header and the browser tab.
+
+Upload the PNG files, not the SVG files. The SVG text only looks right on a
+computer with the Helvetica Neue font.
+
 If something looks wrong
 ------------------------
 - Images missing: the assets folder didn't upload. Upload the 16 files into a
@@ -52,3 +72,5 @@ If something looks wrong
   must sit in the repository root next to README.md.
 - Boxes such as {% hint %} show as plain text: the space was filled by
   "Import" instead of Git Sync. Delete the space and use Git Sync (step 2).
+- Logo or favicon missing after a sync: they aren't synced from GitHub.
+  Upload them again in Settings > Customization (step 4).
