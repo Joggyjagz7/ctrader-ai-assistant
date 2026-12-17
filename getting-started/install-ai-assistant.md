@@ -35,7 +35,11 @@ cTrader Store opens on the list of multi-platform plugins. Tap **AI Assistant** 
 {% step %}
 ### Install it
 
-Check the details: the plugin is free and works on Windows, Mac, Mobile and Web. Tap **Install**.
+The details page opens. Check that it shows **Multi-platform plugin** and lists **Mobile** among the supported apps.
+
+<figure><img src="../assets/store-details-mobile.jpg" alt="The top of the AI Assistant details page in cTrader Store, showing Multi-platform plugin, the download count, Version 1.0 from July 2026, and Windows, Mac, Mobile and Web" width="300"></figure>
+
+Below the details, check that the plugin is **Free**, then tap **Install**.
 
 <figure><img src="../assets/install-4-install-button.png" alt="The AI Assistant details page with the Install button highlighted" width="300"></figure>
 {% endstep %}
