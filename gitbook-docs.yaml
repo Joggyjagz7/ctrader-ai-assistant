@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: AI Assistant for cTrader Mobile
+  structure:
+    - type: space
+      key: space-ai-assistant-guide
+      title: AI Assistant for cTrader Mobile
+      path: guide
+      default: true
+      content:
+        directory: ./
+        language: en
